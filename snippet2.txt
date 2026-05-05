@@ -1,0 +1,9 @@
+1452:     <!-- Modal 6 - 추가 프로젝트 -->
+1453:     <div id="modal6" class="modal" onclick="if(event.target===this) closeModal('modal6')">
+1454:         <div class="modal-content" onclick="event.stopPropagation()">
+1455:             <div class="modal-header">
+1456:                 <h3>Trip 예약 사이트</h3>
+1457:                 <button class="modal-close" onclick="closeModal('modal6')">×</button>
+1458:             </div>
+1459:             <div class="modal-body">
+1460:                 <div class="modal-top-image" style="margin-bottom: 28px;">
